@@ -1,5 +1,3 @@
--- Run in Supabase: SQL Editor > New query > paste > Run
--- Returns usernames + join date ONLY (never password_hash), and only if the caller's login is valid.
 
 create or replace function public.list_users(p_username text, p_password text)
 returns table (username text, created_at timestamptz)
